@@ -88,4 +88,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dadc99030684b8b479c2f7fe9898d853, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LetterSpace
-  letterAssociated: 97
+  bgImage: {fileID: 7710756702883018402}
+  hintColor: {r: 1, g: 0.85, b: 0.3, a: 1}

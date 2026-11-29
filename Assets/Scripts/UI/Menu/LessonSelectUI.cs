@@ -17,7 +17,7 @@ public class LessonSelectUI : MonoBehaviour
         foreach(Transform child in cardsContainer)
             Destroy(child);
 
-        /*foreach(PreloadedLessonData preloadedLesson in catalog.lessons)
+        foreach(PreloadedLessonData preloadedLesson in catalog.lessons)
         {
             if (preloadedLesson == null || preloadedLesson.words.Count == 0) continue;
 
@@ -27,7 +27,7 @@ public class LessonSelectUI : MonoBehaviour
                 GameSession.SelectPreloaded(preloadedLesson);
                 SceneLoader.LoadGameplay();
             });
-        }*/
+        }
 
         foreach(LessonData customLesson in storageService.LoadAll().lessons)
         {

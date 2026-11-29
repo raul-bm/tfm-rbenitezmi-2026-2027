@@ -13,4 +13,34 @@ MonoBehaviour:
   m_Name: Lesson_Cocina
   m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonData
   title: Cocina
-  words: []
+  words:
+  - text: SAL
+    image: {fileID: -836165567989785981, guid: f62f86eec87a0cb458b844fdbb82b4f4, type: 3}
+    audio: {fileID: 8300000, guid: 203f2b59f087de34186c2a91f3891e52, type: 3}
+  - text: OLLA
+    image: {fileID: 7420704234730557547, guid: 2d84b04b9f88bfe429e865c1ea618f52, type: 3}
+    audio: {fileID: 8300000, guid: 4d0611c877f5b27498fbffba0bfbc433, type: 3}
+  - text: VASO
+    image: {fileID: -6256374790687553542, guid: b05fd13f505eea740bc858ba0b22f2de, type: 3}
+    audio: {fileID: 8300000, guid: 921cc5c35edeba040bed0c612fa7a137, type: 3}
+  - text: TAZA
+    image: {fileID: 7383808676064631829, guid: 984a35eaa416ebb479bae41ce22c36da, type: 3}
+    audio: {fileID: 8300000, guid: f36e2cd31d9165948916a243db513381, type: 3}
+  - text: PLATO
+    image: {fileID: -4571784354412453338, guid: 0067be9e7dfba194d9e0e73af248d79f, type: 3}
+    audio: {fileID: 8300000, guid: 913fb6941adcfae40ae5f6e0135c7426, type: 3}
+  - text: HORNO
+    image: {fileID: 955862430834612186, guid: 48a26e6115168c24aa396a8ed00235e0, type: 3}
+    audio: {fileID: 8300000, guid: 2bde0eab127570b44b56e32c2c72d5d3, type: 3}
+  - text: NEVERA
+    image: {fileID: 3480749079055136602, guid: 1c4a459668c35cd499bb060718610855, type: 3}
+    audio: {fileID: 8300000, guid: 738831c15d85a2941ae129b6dc68e91a, type: 3}
+  - text: BOTELLA
+    image: {fileID: 6611063975212234208, guid: e5870c53acd6c7a4c9bbabfd738f41ef, type: 3}
+    audio: {fileID: 8300000, guid: 2816c47682bb35849ab35303de41d305, type: 3}
+  - text: CUCHARA
+    image: {fileID: -6543225072049094477, guid: 1453a19e93c995946816c08325248d5c, type: 3}
+    audio: {fileID: 8300000, guid: b6b7bb4a56a987d4ead642783a9fff32, type: 3}
+  - text: TENEDOR
+    image: {fileID: -1164972400582626219, guid: bf6d3e2ee07d29e43ba21702b4389125, type: 3}
+    audio: {fileID: 8300000, guid: d50ce09e6aaa2b2439417cae4f392622, type: 3}

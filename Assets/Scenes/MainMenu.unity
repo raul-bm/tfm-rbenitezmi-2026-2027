@@ -1420,7 +1420,7 @@ MonoBehaviour:
   selectLessonButton: {fileID: 1814223875}
   backButton: {fileID: 1058541479}
   randomLessonButton: {fileID: 572911433}
-  catalog: {fileID: 0}
+  catalog: {fileID: 11400000, guid: c51f02e54a8fe8d4c870196949d49cf3, type: 2}
   storageService: {fileID: 757245103}
 --- !u!4 &1192987580
 Transform:
@@ -1831,7 +1831,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb381467c22227d4ea5bca0423851f10, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LessonSelectUI
-  catalog: {fileID: 0}
+  catalog: {fileID: 11400000, guid: c51f02e54a8fe8d4c870196949d49cf3, type: 2}
   storageService: {fileID: 757245103}
   cardsContainer: {fileID: 1925011662}
   cardPrefab: {fileID: 3695106567680443868, guid: b0ed2fdffd4b34b41a5e20db1cb32e2a, type: 3}

@@ -53,11 +53,11 @@ public class MainMenuController : MonoBehaviour
     {
         List<Action> candidates = new List<Action>();
 
-        /*foreach(PreloadedLessonData lesson in catalog.lessons)
+        foreach(PreloadedLessonData lesson in catalog.lessons)
         {
             if (lesson != null && lesson.words.Count > 0 && lesson != GameSession.LastLesson)
                 candidates.Add(() => GameSession.SelectPreloaded(lesson));
-        }*/
+        }
 
         foreach(LessonData lesson in storageService.LoadAll().lessons)
         {

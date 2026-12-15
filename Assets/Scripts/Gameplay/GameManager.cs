@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
 
     [Header("Referencias de la escena")]
     [SerializeField] private Transform letterSpaces;
-    [SerializeField] private RectTransform panelLettersToDrag;
+    [SerializeField] private RectTransform[] letterZones;
     [SerializeField] private Transform dragLayer;
     [SerializeField] private WordPresenter wordPresenter;
     [SerializeField] private LessonCompleteUI lessonCompleteUI;
@@ -25,8 +25,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private LetterToDrag letterToDragPrefab;
 
     [Header("Asistencia progresiva")]
-    [SerializeField] private float hintDelay = 15f;
-    [SerializeField] private float autoPlaceDelay = 30f;
+    [SerializeField] private float hintDelay = PlayerProfile.DefaultHintDelay;
     [SerializeField] private float helpMoveDuration = 1.5f;
     [SerializeField] private int maxAutoPlacementsWithoutInteraction = 2;
 
@@ -35,6 +34,9 @@ public class GameManager : MonoBehaviour
 
     [Header("Solo para probar la escena sin pasar por el menú")]
     [SerializeField] private string[] testWords = { "SOL", "CASA", "MESA" };
+
+    public event System.Action<string, int, int> WordStarted; // palabra, numero de palabra, total palabras
+    public event System.Action<ActionRecord> ActionHappened;
 
     private const int MaxWordLength = 7;
 
@@ -63,6 +65,11 @@ public class GameManager : MonoBehaviour
     {
         exitButton.onClick.AddListener(AskExit);
         StartCoroutine(LoadLessonAndStart());
+    }
+
+    public void SetHintDelay(float seconds)
+    {
+        hintDelay = seconds;
     }
 
     private IEnumerator LoadLessonAndStart()
@@ -118,22 +125,64 @@ public class GameManager : MonoBehaviour
         for(int i = 0; i < word.text.Length; i++)
         {
             LetterSpace space = Instantiate(letterSpacePrefab, letterSpaces);
-            space.Init(word.text[i]);
+            space.Init(word.text[i], i);
             activeSpaces.Add(space);
 
-            LetterToDrag letter = Instantiate(letterToDragPrefab, panelLettersToDrag);
-            letter.InitiateLetter(word.text[i], dragLayer);
+            LetterToDrag letter = Instantiate(letterToDragPrefab, letterZones[0]);
+            letter.InitiateLetter(word.text[i], i, dragLayer);
             activeLetters.Add(letter);
         }
 
-        ScatterLetters();
+        PlaceLettersInZones();
         isPlaying = true;
+
+        WordStarted?.Invoke(word.text, currentWordIndex + 1, words.Count);
     }
 
-    private void ScatterLetters()
+    private void PlaceLettersInZones()
     {
-        Rect area = panelLettersToDrag.rect;
-        Vector2 letterSize = activeLetters[0].GetComponent<RectTransform>().rect.size;
+        List<LetterToDrag> leftLetters = new List<LetterToDrag>();
+        List<LetterToDrag> rightLetters = new List<LetterToDrag>();
+
+        int leftCapacity = GetZoneCapacity(letterZones[0]);
+        int rightCapacity = GetZoneCapacity(letterZones[1]);
+
+        foreach(LetterToDrag letter in activeLetters)
+        {
+            bool goLeft = Random.Range(0, 2) == 0;
+
+            if (goLeft && leftLetters.Count >= leftCapacity)
+                goLeft = false;
+            else if (!goLeft && rightLetters.Count >= rightCapacity)
+                goLeft = true;
+
+            if (goLeft)
+                leftLetters.Add(letter);
+            else
+                rightLetters.Add(letter);
+        }
+
+        ScatterLetters(letterZones[0], leftLetters);
+        ScatterLetters(letterZones[1], rightLetters);
+    }
+
+    private int GetZoneCapacity(RectTransform zone)
+    {
+        Vector2 letterSize = letterToDragPrefab.GetComponent<RectTransform>().rect.size;
+
+        int cols = Mathf.Max(1, Mathf.FloorToInt(zone.rect.width / (letterSize.x + letterSpacing)));
+        int rows = Mathf.Max(1, Mathf.FloorToInt(zone.rect.height / (letterSize.y + letterSpacing)));
+
+        return cols * rows;
+    }
+
+    private void ScatterLetters(RectTransform zone, List<LetterToDrag> letters)
+    {
+        if (letters.Count == 0)
+            return;
+
+        Rect area = zone.rect;
+        Vector2 letterSize = letters[0].GetComponent<RectTransform>().rect.size;
         float cellW = letterSize.x + letterSpacing;
         float cellH = letterSize.y + letterSpacing;
 
@@ -147,19 +196,27 @@ public class GameManager : MonoBehaviour
             for (int c = 0; c < cols; c++)
                 cells.Add(new Vector2(startX + c * cellW, startY + r * cellH));
 
-        for (int i = cells.Count - 1; i > 0; i--)
-        {
-            int j = Random.Range(0, i + 1);
-            (cells[i], cells[j]) = (cells[j], cells[i]);
-        }
+        Shuffle(cells);
 
-        for (int i = 0; i < activeLetters.Count; i++)
+        for (int i = 0; i < letters.Count; i++)
         {
-            RectTransform rt = activeLetters[i].GetComponent<RectTransform>();
+            letters[i].transform.SetParent(zone, false);
+            RectTransform rt = letters[i].GetComponent<RectTransform>();
             rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
             Vector2 jitter = new Vector2(Random.Range(-1f, 1f), Random.Range(-1f, 1f)) * (letterSpacing * 0.3f);
             rt.anchoredPosition = cells[i % cells.Count] + jitter;
-            activeLetters[i].SaveHomePosition();
+            letters[i].SaveHomePosition();
+        }
+    }
+
+    private static void Shuffle<T>(List<T> list)
+    {
+        for (int i = list.Count - 1; i >= 0; i--)
+        {
+            int j = Random.Range(0, i + 1);
+            T temp = list[i];
+            list[i] = list[j];
+            list[j] = temp;
         }
     }
 
@@ -172,7 +229,7 @@ public class GameManager : MonoBehaviour
 
         if (helpLevel == 0 && inactivityTimer >= hintDelay)
             ShowHint();
-        else if (helpLevel == 1 && inactivityTimer >= autoPlaceDelay)
+        else if (helpLevel == 1 && inactivityTimer >= hintDelay * 2f)
             AutoPlaceHintedLetter();
     }
 
@@ -182,6 +239,8 @@ public class GameManager : MonoBehaviour
         hintedSpace.SetHint(true);
         hintedLetter.SetHint(true);
         helpLevel = 1;
+
+        ReportAction(ActionType.Hint, hintedLetter, hintedSpace, LetterInputMethod.None);
     }
 
     private void AutoPlaceHintedLetter()
@@ -194,12 +253,17 @@ public class GameManager : MonoBehaviour
         LetterSpace space = hintedSpace;
         LetterToDrag letter = hintedLetter;
 
+        ReportAction(ActionType.AutoPlace, letter, space, LetterInputMethod.Auto);
+
         ClearHintVisuals();
         if (selectedLetter == letter) ClearSelection();
 
         space.isOccupied = true;
         autoPlacementsInARow++;
         helpLevel = 2;
+
+        if (autoPlacementsInARow >= maxAutoPlacementsWithoutInteraction)
+            ReportAction(ActionType.HelpPaused, null, null, LetterInputMethod.None);
 
         letter.AutoMoveTo(space, helpMoveDuration, () => CompletePlacement(letter, space));
     }
@@ -235,6 +299,12 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    public void NotifyImageZoom()
+    {
+        NotifyInteraction();
+        ReportAction(ActionType.ZoomImage, null, null, LetterInputMethod.None);
+    }
+
     private void ResetHelp()
     {
         ClearHintVisuals();
@@ -259,6 +329,8 @@ public class GameManager : MonoBehaviour
         ClearSelection();
         selectedLetter = letter;
         letter.SetSelected(true);
+
+        ReportAction(ActionType.SelectLetter, letter, null, LetterInputMethod.Tap);
     }
 
     public void ClearSelection()
@@ -272,10 +344,10 @@ public class GameManager : MonoBehaviour
         if (selectedLetter == null) return;
         LetterToDrag letter = selectedLetter;
         ClearSelection();
-        TryPlace(letter, space);
+        TryPlace(letter, space, LetterInputMethod.Tap);
     }
 
-    public void TryPlace(LetterToDrag letter, LetterSpace space)
+    public void TryPlace(LetterToDrag letter, LetterSpace space, LetterInputMethod input)
     {
         if (!isPlaying || letter.isLocked) return;
         NotifyInteraction();
@@ -287,9 +359,15 @@ public class GameManager : MonoBehaviour
         }
 
         if (letter.letterAssociated == space.letterAssociated)
+        {
+            ReportAction(ActionType.PlaceCorrect, letter, space, input);
             CompletePlacement(letter, space);
+        }
         else
+        {
+            ReportAction(ActionType.PlaceWrong, letter, space, input);
             letter.ReturnHome(true);
+        }
     }
 
     private void CompletePlacement(LetterToDrag letter, LetterSpace space)
@@ -302,7 +380,10 @@ public class GameManager : MonoBehaviour
         ResetHelp();
 
         if (lettersPlaced >= activeSpaces.Count)
+        {
+            ReportAction(ActionType.WordCompleted, null, null, LetterInputMethod.None);
             StartCoroutine(WordCompleted());
+        }
     }
 
     private IEnumerator WordCompleted()
@@ -323,12 +404,49 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    private void ReportAction(ActionType type, LetterToDrag letter, LetterSpace space, LetterInputMethod input)
+    {
+        ActionRecord action = new ActionRecord();
+        action.type = type;
+        action.inputUsed = input;
+
+        if(space != null)
+            action.slotIndex = space.slotIndex;
+
+        if(letter != null)
+        {
+            action.letter = letter.letterAssociated.ToString();
+            action.letterIndex = letter.letterIndex;
+
+            if (space != null && !space.isOccupied && space.letterAssociated == letter.letterAssociated)
+                action.correctSlotIndex = space.slotIndex;
+            else
+                action.correctSlotIndex = FindFreeSlotForLetter(letter);
+        }
+
+        ActionHappened?.Invoke(action);
+    }
+
+    private int FindFreeSlotForLetter(LetterToDrag letter)
+    {
+        foreach (LetterSpace space in activeSpaces)
+        {
+            if (!space.isOccupied && space.letterAssociated == letter.letterAssociated)
+                return space.slotIndex;
+        }
+
+        return -1;
+    }
+
     private void ClearLevel()
     {
         ClearSelection();
         ClearHintVisuals();
         DestroyChildren(letterSpaces);
-        DestroyChildren(panelLettersToDrag);
+
+        foreach (RectTransform zone in letterZones)
+            DestroyChildren(zone);
+
         DestroyChildren(dragLayer);
         activeSpaces.Clear();
         activeLetters.Clear();
@@ -348,7 +466,8 @@ public class GameManager : MonoBehaviour
     {
         confirmDialog.Show("¿Quieres salir de la lección?", () =>
         {
-            GameSession.OpenLessonSelectOnMenu = true;
+            ReportAction(ActionType.ExitGame, null, null, LetterInputMethod.None);
+            GameSession.MenuStartScreen = MenuScreen.LessonSelect;
             SceneLoader.LoadMainMenu();
         });
     }

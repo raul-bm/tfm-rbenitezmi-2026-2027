@@ -55,7 +55,7 @@ public class WordPresenter : MonoBehaviour
     {
         if (current == null || current.image == null) return;
 
-        GameManager.Instance.NotifyInteraction();
+        GameManager.Instance.NotifyImageZoom();
 
         zoomImage.sprite = current.image;
         zoomImage.preserveAspect = true;

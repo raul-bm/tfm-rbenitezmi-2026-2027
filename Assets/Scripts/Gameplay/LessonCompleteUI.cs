@@ -12,10 +12,14 @@ public class LessonCompleteUI : MonoBehaviour
     {
         anotherLessonButton.onClick.AddListener(() =>
         {
-            GameSession.OpenLessonSelectOnMenu = true;
+            GameSession.MenuStartScreen = MenuScreen.LessonSelect;
             SceneLoader.LoadMainMenu();
         });
-        menuButton.onClick.AddListener(SceneLoader.LoadMainMenu);
+        menuButton.onClick.AddListener(() =>
+        {
+            GameSession.MenuStartScreen = MenuScreen.PlayerMenu;
+            SceneLoader.LoadMainMenu();
+        });
     }
 
     public void Show(int wordsCompleted)

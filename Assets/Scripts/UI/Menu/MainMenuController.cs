@@ -5,80 +5,40 @@ using UnityEngine.UI;
 
 public class MainMenuController : MonoBehaviour
 {
-    [SerializeField] private GameObject panelMain;
-    [SerializeField] private GameObject panelLessonSelect;
-    [SerializeField] private Button selectLessonButton;
-    [SerializeField] private Button backButton;
-
-    [Header("Lección aleatoria")]
-    [SerializeField] private Button randomLessonButton;
-    [SerializeField] private PreloadedLessonCatalog catalog;
-    [SerializeField] private CustomLessonStorageService storageService;
-
-    private void Awake()
-    {
-        randomLessonButton.onClick.AddListener(PlayRandomLesson);
-        selectLessonButton.onClick.AddListener(ShowLessonSelect);
-        backButton.onClick.AddListener(ShowMain);
-    }
+    [SerializeField] private ScreenNavigator navigator;
+    [SerializeField] private GameObject whoPlaysScreen;
+    [SerializeField] private GameObject playerMenuScreen;
+    [SerializeField] private GameObject lessonSelectScreen;
 
     private void Start()
     {
-        if(GameSession.OpenLessonSelectOnMenu)
+        MenuScreen startScreen = GameSession.MenuStartScreen;
+
+        if (!GameSession.IsPlayerSelected())
+            startScreen = MenuScreen.WhoPlays;
+
+        if(startScreen == MenuScreen.WhoPlays)
         {
-            GameSession.OpenLessonSelectOnMenu = false;
-            ShowLessonSelect();
+            navigator.ShowFirst(whoPlaysScreen);
+        }
+        else if(startScreen == MenuScreen.PlayerMenu)
+        {
+            navigator.ShowFirst(playerMenuScreen);
         }
         else
         {
-            ShowMain();
+            navigator.ShowFirst(playerMenuScreen);
+            navigator.Push(lessonSelectScreen);
         }
     }
 
-    public void ShowMain()
+    public void OpenAdmin()
     {
-        panelMain.SetActive(true);
-        panelLessonSelect.SetActive(false);
-    }
+        if (playerMenuScreen.activeSelf)
+            GameSession.MenuStartScreen = MenuScreen.PlayerMenu;
+        else
+            GameSession.MenuStartScreen = MenuScreen.WhoPlays;
 
-    public void ShowLessonSelect()
-    {
-        panelMain.SetActive(false);
-        panelLessonSelect.SetActive(true);
-    }
-
-    public void OpenAdmin() => SceneLoader.LoadAdmin();
-
-    private void PlayRandomLesson()
-    {
-        List<Action> candidates = new List<Action>();
-
-        foreach(PreloadedLessonData lesson in catalog.lessons)
-        {
-            if (lesson != null && lesson.words.Count > 0 && lesson != GameSession.LastLesson)
-                candidates.Add(() => GameSession.SelectPreloaded(lesson));
-        }
-
-        foreach(LessonData lesson in storageService.LoadAll().lessons)
-        {
-            if (lesson.words.Count > 0 && lesson != GameSession.LastLesson)
-                candidates.Add(() => GameSession.SelectCustom(lesson));
-        }
-
-        if (candidates.Count == 0)
-        {
-            if(GameSession.LastLesson != null)
-            {
-                if (GameSession.LastLesson is PreloadedLessonData p) GameSession.SelectPreloaded(p);
-                else if (GameSession.LastLesson is LessonData d) GameSession.SelectCustom(d);
-
-                SceneLoader.LoadGameplay();
-            }
-
-            return;
-        }
-
-        candidates[UnityEngine.Random.Range(0, candidates.Count)].Invoke();
-        SceneLoader.LoadGameplay();
+        SceneLoader.LoadAdmin();
     }
 }

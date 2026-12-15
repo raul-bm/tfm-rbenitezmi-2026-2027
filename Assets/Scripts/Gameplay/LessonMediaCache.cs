@@ -11,12 +11,6 @@ public class LessonMediaCache : MonoBehaviour
     {
         ClearCache();
 
-        if (!lesson.isPersonalized)
-        {
-            onReady?.Invoke();
-            yield break;
-        }
-
         foreach (WordItemData word in lesson.words)
         {
             Sprite sprite = RuntimeMediaLoader.LoadSprite(word.imageRoute);

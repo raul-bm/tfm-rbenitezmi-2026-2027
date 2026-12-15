@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -81,5 +83,74 @@ public class CustomLessonStorageService : MonoBehaviour
 
         File.WriteAllBytes(fullPath, WavUtility.FromAudioClip(clip));
         return relativePath;
+    }
+
+    public List<LessonData> GetGeneralLessons()
+    {
+        List<LessonData> result = new List<LessonData>();
+
+        foreach(LessonData lesson in LoadAll().lessons)
+        {
+            if (string.IsNullOrEmpty(lesson.ownerPlayerId))
+                result.Add(lesson);
+        }
+
+        return result;
+    }
+
+    public List<LessonData> GetLessonsOfPlayer(string playerId)
+    {
+        List<LessonData> result = new List<LessonData>();
+
+        foreach(LessonData lesson in LoadAll().lessons)
+        {
+            if (lesson.ownerPlayerId == playerId)
+                result.Add(lesson);
+        }
+
+        return result;
+    }
+
+    public LessonData CreateNewLesson(string ownerPlayerId)
+    {
+        LessonData lesson = new LessonData();
+        lesson.id = Guid.NewGuid().ToString("N");
+        lesson.title = "";
+
+        if (ownerPlayerId == null)
+            lesson.ownerPlayerId = "";
+        else
+            lesson.ownerPlayerId = ownerPlayerId;
+
+        return lesson;
+    }
+
+    public void DeleteAllLessonsOfPlayer(string playerId)
+    {
+        LessonDatabase db = LoadAll();
+
+        foreach(LessonData lesson in db.lessons)
+        {
+            if(lesson.ownerPlayerId == playerId)
+            {
+                string lessonFolder = Path.Combine(MediaRoot, lesson.id);
+                if(Directory.Exists(lessonFolder))
+                    Directory.Delete(lessonFolder, true);
+            }
+        }
+
+        db.lessons.RemoveAll(l => l.ownerPlayerId == playerId);
+        SaveAll(db);
+    }
+
+    public LessonData GetLesson(string lessonId)
+    {
+        foreach(LessonData lesson in LoadAll().lessons)
+        {
+            if (lesson.id == lessonId)
+                return lesson;
+        }
+
+        return null;
     }
 }

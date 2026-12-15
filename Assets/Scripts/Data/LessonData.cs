@@ -15,8 +15,13 @@ public class LessonData
 {
     public string id;
     public string title;
-    public bool isPersonalized;
+    public string ownerPlayerId = "";
     public List<WordItemData> words = new List<WordItemData>();
+
+    public bool IsGeneral()
+    {
+        return string.IsNullOrEmpty(ownerPlayerId);
+    }
 }
 
 [Serializable]

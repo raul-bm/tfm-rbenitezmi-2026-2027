@@ -17,6 +17,7 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     [SerializeField] private Color hintColor = new Color(0.55f, 0.8f, 1f);
 
     public char letterAssociated {  get; private set; }
+    public int letterIndex { get; private set; }
     public bool isLocked { get; private set; }
     public bool isDragging { get; private set; }
 
@@ -41,9 +42,10 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         rootCanvas = GetComponentInParent<Canvas>().rootCanvas;
     }
 
-    public void InitiateLetter(char letter, Transform dragLayerTransform)
+    public void InitiateLetter(char letter, int index, Transform dragLayerTransform)
     {
         letterAssociated = letter;
+        letterIndex = index;
         letterText.text = letterAssociated.ToString();
         dragLayer = dragLayerTransform;
     }

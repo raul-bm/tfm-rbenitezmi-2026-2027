@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0067be9e7dfba194d9e0e73af248d79f
+guid: c4ff5d509d52ff04c85bfac00d6428e6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4571784354412453338
-    second: plato_0
+      213: 8069449667976684921
+    second: plato 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: plato_0
+      name: plato 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 715
-        height: 472
+        width: 853
+        height: 1280
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 622ae8d1a52cd80c0800000000000000
-      internalID: -4571784354412453338
+      spriteID: 975e4a028b17cff60800000000000000
+      internalID: 8069449667976684921
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      plato_0: -4571784354412453338
+      plato 1_0: 8069449667976684921
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

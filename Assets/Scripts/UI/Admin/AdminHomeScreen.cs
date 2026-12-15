@@ -62,7 +62,8 @@ public class AdminHomeScreen : MonoBehaviour
                     playerService.LoadPhoto(player),
                     () => OpenProfile(player.id),
                     () => OpenPlayerEditor(player.id),
-                    () => AskDeletePlayer(player));
+                    () => AskDeletePlayer(player),
+                    player.id);
             }
             else
             {

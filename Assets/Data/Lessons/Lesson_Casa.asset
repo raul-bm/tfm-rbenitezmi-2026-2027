@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d9974c45419f47865d752f8916f24, type: 3}
+  m_Name: Lesson_Casa
+  m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonData
+  title: Casa
+  words:
+  - text: CAMA
+    image: {fileID: 3269279359094584176, guid: 131360c2baa67c846963b1adce0c7129, type: 3}
+    audio: {fileID: 0}
+  - text: MESA
+    image: {fileID: -7473354087148204023, guid: a78b2850d0ec74c4abf3c853f4d243c2, type: 3}
+    audio: {fileID: 0}
+  - text: SILLA
+    image: {fileID: -1292347149522809311, guid: 3604a02cba0a45941bf110ce66cca10f, type: 3}
+    audio: {fileID: 0}
+  - text: RELOJ
+    image: {fileID: -8997582628397930837, guid: 35bd3e447c08bf34c965f45e0f97e01e, type: 3}
+    audio: {fileID: 0}
+  - text: DUCHA
+    image: {fileID: -8926323741035739594, guid: 211c602dcb188b14289aee747fc4abf0, type: 3}
+    audio: {fileID: 0}
+  - text: MARCO
+    image: {fileID: -3019985028412158030, guid: fffbdb406f749c54a8021e4385d4b116, type: 3}
+    audio: {fileID: 0}
+  - text: LLAVES
+    image: {fileID: 317529234716755673, guid: bdbd79a1ce00cdb4883dd577a7abe478, type: 3}
+    audio: {fileID: 0}
+  - text: ESPEJO
+    image: {fileID: -6550897566918066470, guid: dcfe25d9f89cb7b4ba9cf64be3fe66d8, type: 3}
+    audio: {fileID: 0}
+  - text: PUERTA
+    image: {fileID: -6855218837941648915, guid: 992791157b60e4e49a271bd7e8331608, type: 3}
+    audio: {fileID: 0}
+  - text: VENTANA
+    image: {fileID: -1971908586885184288, guid: 94802a764767f06448464be65775ab1b, type: 3}
+    audio: {fileID: 0}

@@ -34,7 +34,7 @@ public class WhoPlaysScreen : MonoBehaviour
             if (index < players.Count)
             {
                 PlayerProfile player = players[index];
-                cards[i].Setup(player.name, playerService.LoadPhoto(player), () => SelectPlayer(player));
+                cards[i].Setup(player.id, player.name, playerService.LoadPhoto(player), () => SelectPlayer(player));
             }
             else
             {

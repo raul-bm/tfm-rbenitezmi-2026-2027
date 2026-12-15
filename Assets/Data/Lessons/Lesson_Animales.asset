@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d9974c45419f47865d752f8916f24, type: 3}
+  m_Name: Lesson_Animales
+  m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonData
+  title: Animales
+  words:
+  - text: PEZ
+    image: {fileID: 4956389334022642783, guid: 0c618cf284edbbb4dbc6967ada50080b, type: 3}
+    audio: {fileID: 0}
+  - text: GATO
+    image: {fileID: -5155329453913746789, guid: caaecf67ad7c71348999e50235438b7d, type: 3}
+    audio: {fileID: 0}
+  - text: VACA
+    image: {fileID: -5850107864648418528, guid: fc5ec25023ccbb04fab409678e28328f, type: 3}
+    audio: {fileID: 0}
+  - text: PATOS
+    image: {fileID: 369504701382012909, guid: 3942c181c339a3a438c13484e9e90dba, type: 3}
+    audio: {fileID: 0}
+  - text: PERRO
+    image: {fileID: -263223404332866493, guid: 7ecfe6e8e16a9514db56b3e370319e0f, type: 3}
+    audio: {fileID: 0}
+  - text: OVEJA
+    image: {fileID: 6803641503067638362, guid: 83ccdf112a84a2c49ab10e3580cc5464, type: 3}
+    audio: {fileID: 0}
+  - text: BURRO
+    image: {fileID: -1649024043432227468, guid: 1a11d108b399d984fa900e2fc3fc6f0b, type: 3}
+    audio: {fileID: 0}
+  - text: CONEJO
+    image: {fileID: 8531308680984915293, guid: 640fef9ca13cf26489fd84697c742771, type: 3}
+    audio: {fileID: 0}
+  - text: CABALLO
+    image: {fileID: -8012410325477036581, guid: e6b3b20441b257a44a5681fff6f4d1de, type: 3}
+    audio: {fileID: 0}
+  - text: GALLINA
+    image: {fileID: -8397991394971173692, guid: 15130b17e770eab47a1a0fd183c1a27d, type: 3}
+    audio: {fileID: 0}

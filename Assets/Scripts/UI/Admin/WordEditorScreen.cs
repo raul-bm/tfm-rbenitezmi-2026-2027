@@ -35,6 +35,7 @@ public class WordEditorScreen : MonoBehaviour
 
     [Header("Botones")]
     [SerializeField] private Button saveButton;
+    [SerializeField] private TMP_Text saveHintText;
     [SerializeField] private Button cancelButton;
 
     private string lessonId;
@@ -251,6 +252,13 @@ public class WordEditorScreen : MonoBehaviour
         bool wordOk = wordField.text.Length >= MinLetters;
         bool imageOk = shownImage != null;
         saveButton.interactable = wordOk && imageOk;
+
+        if (!wordOk)
+            saveHintText.text = "Escribe una palabra de " + MinLetters + " a " + MaxLetters + " letras";
+        else if (!imageOk)
+            saveHintText.text = "Añade una imagen para poder guardar";
+        else
+            saveHintText.text = "";
     }
 
     private void Save()

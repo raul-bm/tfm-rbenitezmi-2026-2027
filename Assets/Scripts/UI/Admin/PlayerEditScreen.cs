@@ -11,6 +11,7 @@ public class PlayerEditScreen : MonoBehaviour
 
     [SerializeField] private TMP_InputField nameField;
     [SerializeField] private Image photoImage;
+    [SerializeField] private AspectRatioFitter photoFitter;
     [SerializeField] private Button fromGalleryButton;
     [SerializeField] private Button cameraButton;
     [SerializeField] private Button saveButton;
@@ -81,6 +82,7 @@ public class PlayerEditScreen : MonoBehaviour
 
         shownPhoto = sprite;
         photoImage.sprite = sprite;
+        UpdateAspect(photoFitter, photoImage.sprite);
         photoImage.gameObject.SetActive(sprite != null);
     }
 
@@ -109,5 +111,13 @@ public class PlayerEditScreen : MonoBehaviour
         }
 
         confirmDialog.Show("¿Salir sin guardar los cambios?", () => navigator.Pop());
+    }
+
+    private void UpdateAspect(AspectRatioFitter fitter, Sprite sprite)
+    {
+        if (fitter == null || sprite == null)
+            return;
+
+        fitter.aspectRatio = sprite.rect.width / sprite.rect.height;
     }
 }

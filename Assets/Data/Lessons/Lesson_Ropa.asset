@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d9974c45419f47865d752f8916f24, type: 3}
+  m_Name: Lesson_Ropa
+  m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonData
+  title: Ropa
+  words:
+  - text: BOTA
+    image: {fileID: -1217511384916408052, guid: c5f30ecba24c3e34d9889f1899ae55b5, type: 3}
+    audio: {fileID: 0}
+  - text: GAFAS
+    image: {fileID: 7193215412660323359, guid: c1de2def6f9ae644e8c896519c2f2bb8, type: 3}
+    audio: {fileID: 0}
+  - text: GORRO
+    image: {fileID: -1383257253876788927, guid: d0f1dfee7dbf1544d8870ac9bf5a84a3, type: 3}
+    audio: {fileID: 0}
+  - text: FALDA
+    image: {fileID: -8997582628397930837, guid: 35bd3e447c08bf34c965f45e0f97e01e, type: 3}
+    audio: {fileID: 0}
+  - text: CAMISA
+    image: {fileID: 2415765318968260191, guid: 96e69ac190d4bd34b9801bfd185fc5d2, type: 3}
+    audio: {fileID: 0}
+  - text: ZAPATO
+    image: {fileID: -8450813098837797213, guid: de194ccb899667842bce1a715236c9f9, type: 3}
+    audio: {fileID: 0}
+  - text: ABRIGO
+    image: {fileID: -2039678045974578555, guid: 49946068bb03ec64d88291af92d5d410, type: 3}
+    audio: {fileID: 0}
+  - text: JERSEY
+    image: {fileID: 1024833355287595140, guid: 434afee6228837c4888f18b7059fdffc, type: 3}
+    audio: {fileID: 0}
+  - text: BUFANDA
+    image: {fileID: 635772835421618204, guid: 06ab78e7afb807f49a6ef5671dde8bae, type: 3}
+    audio: {fileID: 0}
+  - text: VESTIDO
+    image: {fileID: -3548783339771130264, guid: 03cd8d34a2876a24aa768921a41fc3c3, type: 3}
+    audio: {fileID: 0}

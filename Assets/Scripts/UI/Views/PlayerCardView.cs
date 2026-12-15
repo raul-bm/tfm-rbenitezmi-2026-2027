@@ -8,22 +8,39 @@ public class PlayerCardView : MonoBehaviour
     [SerializeField] private Image photoImage;
     [SerializeField] private TMP_Text nameText;
     [SerializeField] private Button button;
-    [SerializeField] private Sprite defaultPhoto;
+    [SerializeField] private AspectRatioFitter photoFitter;
+    [SerializeField] private Image photoFrame;
+    [SerializeField] private TMP_Text initialText;
 
     private Sprite loadedPhoto;
 
-    public void Setup(string playerName, Sprite photo, Action onClick)
+    public void Setup(string playerId, string playerName, Sprite photo, Action onClick)
     {
         ReleasePhoto();
         loadedPhoto = photo;
 
         nameText.text = playerName;
-        photoImage.sprite = photo != null ? photo : defaultPhoto;
 
         button.onClick.RemoveAllListeners();
         button.onClick.AddListener(() => onClick());
 
-        gameObject.SetActive(true);
+        bool hasPhoto = photo != null;
+
+        photoImage.gameObject.SetActive(hasPhoto);
+        initialText.gameObject.SetActive(!hasPhoto);
+        photoFrame.color = PlayerColors.GetColorFromId(playerId);
+
+        if(hasPhoto)
+        {
+            photoImage.sprite = photo;
+            UpdateAspect(photoFitter, photoImage.sprite);
+        }
+        else
+        {
+            initialText.text = PlayerColors.GetInitialFromName(playerName);
+        }
+
+            gameObject.SetActive(true);
     }
 
     public void Hide()
@@ -45,5 +62,13 @@ public class PlayerCardView : MonoBehaviour
     private void OnDestroy()
     {
         ReleasePhoto();
+    }
+
+    private void UpdateAspect(AspectRatioFitter fitter, Sprite sprite)
+    {
+        if (fitter == null || sprite == null)
+            return;
+
+        fitter.aspectRatio = sprite.rect.width / sprite.rect.height;
     }
 }

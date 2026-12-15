@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bf6d3e2ee07d29e43ba21702b4389125
+guid: 3d16d7cc7924d5344980ed76593ace64
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1164972400582626219
-    second: tenedor_0
+      213: 246967320549898338
+    second: tenedor 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tenedor_0
+      name: tenedor 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 612
-        height: 612
+        width: 1280
+        height: 850
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 554732226cf25dfe0800000000000000
-      internalID: -1164972400582626219
+      spriteID: 268b18438776d6300800000000000000
+      internalID: 246967320549898338
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      tenedor_0: -1164972400582626219
+      tenedor 1_0: 246967320549898338
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

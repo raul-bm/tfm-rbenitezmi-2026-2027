@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 984a35eaa416ebb479bae41ce22c36da
+guid: e820898536dffba419e02f16dc94b29d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7383808676064631829
-    second: taza_0
+      213: -4284231805922096032
+    second: taza 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: taza_0
+      name: taza 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 612
-        height: 459
+        width: 1280
+        height: 853
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 51c974aaede887660800000000000000
-      internalID: 7383808676064631829
+      spriteID: 06c45901fd95b84c0800000000000000
+      internalID: -4284231805922096032
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      taza_0: 7383808676064631829
+      taza 1_0: -4284231805922096032
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonCatalog
   lessons:
   - {fileID: 11400000, guid: 6edd680b91152a64db0f266b3f0f19ea, type: 2}
+  - {fileID: 11400000, guid: 65aac7422630f574da7f3e85574aec0d, type: 2}
+  - {fileID: 11400000, guid: 087b7aa0b9bb3b24e85e4a8c4750bc86, type: 2}
+  - {fileID: 11400000, guid: cb8e02b370f8c914ab542b2efd822284, type: 2}
+  - {fileID: 11400000, guid: 64a9a70a98c903742b59b83e3713bc46, type: 2}
+  - {fileID: 11400000, guid: 78172cc49be539e4fbdb3d35a453b253, type: 2}

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d9974c45419f47865d752f8916f24, type: 3}
+  m_Name: Lesson_Barrio
+  m_EditorClassIdentifier: Assembly-CSharp::PreloadedLessonData
+  title: Barrio
+  words:
+  - text: BAR
+    image: {fileID: 5156776694448688124, guid: cd63031bdf377354595359309b80a040, type: 3}
+    audio: {fileID: 0}
+  - text: BUS
+    image: {fileID: 1223958431475000254, guid: 78c62a88f0501a6429236b61dcb3fddf, type: 3}
+    audio: {fileID: 0}
+  - text: TAXI
+    image: {fileID: 3909567947608573584, guid: d352c1524fc35e545af8aba944d434f1, type: 3}
+    audio: {fileID: 0}
+  - text: CALLE
+    image: {fileID: 6371393866465410784, guid: 8697957c1e5e56649aeb81da36476011, type: 3}
+    audio: {fileID: 0}
+  - text: COCHE
+    image: {fileID: -4096625260028977585, guid: 252ae2948bebac145872c5fc95da4854, type: 3}
+    audio: {fileID: 0}
+  - text: PLAZA
+    image: {fileID: 7388700788796767665, guid: ec30c2a1c856c3547a3c05428649e7b5, type: 3}
+    audio: {fileID: 0}
+  - text: BANCO
+    image: {fileID: -902982901966222709, guid: 69c4565fb87d6c54c89f2f9d8200e473, type: 3}
+    audio: {fileID: 0}
+  - text: TIENDA
+    image: {fileID: 2424874451291235672, guid: 3f58646b5938ca94dbcd24011602ff67, type: 3}
+    audio: {fileID: 0}
+  - text: PARQUE
+    image: {fileID: -2194017093396156155, guid: f93ee63fa9ca50344820ec6d8eb9649b, type: 3}
+    audio: {fileID: 0}
+  - text: FUENTE
+    image: {fileID: -5253238463223486848, guid: e2287d3b2bda0d542996859c55f4d89e, type: 3}
+    audio: {fileID: 0}

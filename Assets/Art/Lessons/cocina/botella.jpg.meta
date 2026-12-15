@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e5870c53acd6c7a4c9bbabfd738f41ef
+guid: f28763b9896144e4ebc90dd574fa9fa9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6611063975212234208
-    second: botella_0
+      213: 1910558104256577360
+    second: botella 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: botella_0
+      name: botella 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 612
-        height: 452
+        width: 1500
+        height: 1233
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e538e598a73fbb50800000000000000
-      internalID: 6611063975212234208
+      spriteID: 05ff4f6297aa38a10800000000000000
+      internalID: 1910558104256577360
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      botella_0: 6611063975212234208
+      botella 1_0: 1910558104256577360
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

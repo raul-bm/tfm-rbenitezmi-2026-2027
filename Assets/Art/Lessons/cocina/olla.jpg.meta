@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2d84b04b9f88bfe429e865c1ea618f52
+guid: 5b911c519a203b843b60c5f214a100ac
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7420704234730557547
-    second: olla_0
+      213: -4181777993198413275
+    second: olla 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: olla_0
+      name: olla 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 612
-        height: 408
+        width: 1280
+        height: 853
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b601a565f23abf660800000000000000
-      internalID: 7420704234730557547
+      spriteID: 52adcd9321757f5c0800000000000000
+      internalID: -4181777993198413275
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      olla_0: 7420704234730557547
+      olla 1_0: -4181777993198413275
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

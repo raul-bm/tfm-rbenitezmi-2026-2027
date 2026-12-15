@@ -644,7 +644,9 @@ MonoBehaviour:
   viewText: {fileID: 4422378039765211421}
   editButton: {fileID: 6933245213178999972}
   deleteButton: {fileID: 4861133234731443765}
-  defaultImage: {fileID: 0}
+  photoFitter: {fileID: 0}
+  photoFrame: {fileID: 0}
+  initialText: {fileID: 0}
 --- !u!1 &7425781502617690566
 GameObject:
   m_ObjectHideFlags: 0

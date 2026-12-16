@@ -74,8 +74,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4293979110
-  m_fontColor: {r: 0.9019608, g: 0.92156863, b: 0.9411765, a: 1}
+    rgba: 4281542943
+  m_fontColor: {r: 0.12156863, g: 0.16078432, b: 0.2, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -198,14 +198,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.8669597, b: 0.6556604, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f7ec3274df05dd447aa3c584e5822f0d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dca16c0d5b0c4384787ae4ccfb5645ec, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -229,9 +229,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LetterToDrag
   letterText: {fileID: 8273239741578915246}
   dragOffsetY: 60
-  normalColor: {r: 1, g: 1, b: 1, a: 1}
-  selectedColor: {r: 1, g: 0.85, b: 0.3, a: 1}
-  hintColor: {r: 0.55, g: 0.8, b: 1, a: 1}
+  normalColor: {r: 0.9411765, g: 0.78431374, b: 0.5411765, a: 1}
+  selectedColor: {r: 1, g: 0.8705511, b: 0.4575472, a: 1}
+  hintColor: {r: 0.53733534, g: 0.78878516, b: 0.990566, a: 1}
+  lockedColor: {r: 0.3529412, g: 0.8392157, b: 0.37254903, a: 1}
 --- !u!225 &2014882480108337863
 CanvasGroup:
   m_ObjectHideFlags: 0

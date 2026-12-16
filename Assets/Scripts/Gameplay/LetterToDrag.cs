@@ -12,9 +12,11 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     [SerializeField] private float dragOffsetY = 60f;
 
     [Header("Colores")]
-    [SerializeField] private Color normalColor = Color.white;
-    [SerializeField] private Color selectedColor = new Color(1f, 0.85f, 0.3f);
-    [SerializeField] private Color hintColor = new Color(0.55f, 0.8f, 1f);
+    [SerializeField] private Color normalColor;
+    [SerializeField] private Color selectedColor;
+    [SerializeField] private Color hintColor;
+    [SerializeField] private Color lockedColor;
+
 
     public char letterAssociated {  get; private set; }
     public int letterIndex { get; private set; }
@@ -119,6 +121,7 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0.5f);
         rect.anchoredPosition = Vector2.zero;
         transform.localScale = Vector3.one;
+        
         RefreshVisual();
     }
 
@@ -145,7 +148,17 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
 
     private void RefreshVisual()
     {
-        bgImage.color = isHinted ? hintColor : isSelected ? selectedColor : normalColor;
+        if (isLocked)
+        {
+            bgImage.color = lockedColor;
+            letterText.color = Color.white;
+        }
+        else if (isHinted)
+            bgImage.color = hintColor;
+        else if (isSelected)
+            bgImage.color = selectedColor;
+        else
+            bgImage.color = normalColor;
     }
 
     private IEnumerator TravelRoutine(Transform target, float duration, Action onArrived)

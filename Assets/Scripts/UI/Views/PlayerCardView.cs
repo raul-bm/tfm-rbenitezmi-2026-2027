@@ -28,15 +28,16 @@ public class PlayerCardView : MonoBehaviour
 
         photoImage.gameObject.SetActive(hasPhoto);
         initialText.gameObject.SetActive(!hasPhoto);
-        photoFrame.color = PlayerColors.GetColorFromId(playerId);
 
         if(hasPhoto)
         {
             photoImage.sprite = photo;
+            photoFrame.color = Color.white;
             UpdateAspect(photoFitter, photoImage.sprite);
         }
         else
         {
+            photoFrame.color = PlayerColors.GetColorFromId(playerId);
             initialText.text = PlayerColors.GetInitialFromName(playerName);
         }
 

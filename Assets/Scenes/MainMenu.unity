@@ -127,6 +127,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1463390571}
     m_Modifications:
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5320651802498639547, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
       propertyPath: m_Name
       value: PlayerCard (2)
@@ -3127,6 +3135,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1463390571}
     m_Modifications:
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5320651802498639547, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
       propertyPath: m_Name
       value: PlayerCard (1)
@@ -3240,6 +3256,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1463390571}
     m_Modifications:
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5320651802498639547, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
       propertyPath: m_Name
       value: PlayerCard (3)
@@ -4256,6 +4280,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1463390571}
     m_Modifications:
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4631279674145121082, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5320651802498639547, guid: 9f315df3b4f8e9648b7de8cb2ea46737, type: 3}
       propertyPath: m_Name
       value: PlayerCard
@@ -4586,7 +4618,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4793016564768960929, guid: 9bbfdb1e9ea778f4da17b5144c7067af, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 100
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 4793016564768960929, guid: 9bbfdb1e9ea778f4da17b5144c7067af, type: 3}
       propertyPath: m_LocalPosition.x

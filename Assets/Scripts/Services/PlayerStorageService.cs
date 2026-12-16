@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class PlayerStorageService : MonoBehaviour
 {
+    private const string DefaultPlayerKeyPlayerPrefs = "default_player_created";
+
     [SerializeField] private HistoryStorageService historyService;
     [SerializeField] private CustomLessonStorageService lessonService;
 
@@ -138,5 +140,22 @@ public class PlayerStorageService : MonoBehaviour
 
         if (GameSession.CurrentPlayerId == playerId)
             GameSession.ClearPlayer();
+    }
+
+    // El método solo creará el jugador Invitado si aun no se ha creado, es decir, la primera vez que se juega
+    public void CreateDefaultPlayer()
+    {
+        if (PlayerPrefs.HasKey(DefaultPlayerKeyPlayerPrefs))
+            return;
+
+        if(GetAllPlayers().Count == 0)
+        {
+            PlayerProfile defaultPlayer = CreateNewPlayer();
+            defaultPlayer.name = "Invitado";
+            SaveOrUpdatePlayer(defaultPlayer);
+        }
+
+        PlayerPrefs.SetInt(DefaultPlayerKeyPlayerPrefs, 1);
+        PlayerPrefs.Save();
     }
 }

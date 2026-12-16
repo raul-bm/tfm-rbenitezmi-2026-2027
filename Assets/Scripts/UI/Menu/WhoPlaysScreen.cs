@@ -14,6 +14,8 @@ public class WhoPlaysScreen : MonoBehaviour
 
     private void OnEnable()
     {
+        playerService.CreateDefaultPlayer();
+
         players = playerService.GetAllPlayers();
 
         paginator.Setup(players.Count, cards.Length, ShowPage);

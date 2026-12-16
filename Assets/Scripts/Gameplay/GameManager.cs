@@ -49,6 +49,7 @@ public class GameManager : MonoBehaviour
     private bool isPlaying;
 
     private float inactivityTimer;
+    private bool isZooming = false;
     private int helpLevel;
     private int autoPlacementsInARow;
     private LetterSpace hintedSpace;
@@ -225,7 +226,8 @@ public class GameManager : MonoBehaviour
         if (!isPlaying) return;
         if (autoPlacementsInARow >= maxAutoPlacementsWithoutInteraction) return;
 
-        inactivityTimer += Time.deltaTime;
+        if(!isZooming)
+            inactivityTimer += Time.deltaTime;
 
         if (helpLevel == 0 && inactivityTimer >= hintDelay)
             ShowHint();
@@ -301,8 +303,20 @@ public class GameManager : MonoBehaviour
 
     public void NotifyImageZoom()
     {
+        if (isZooming)
+            return;
+
         NotifyInteraction();
         ReportAction(ActionType.ZoomImage, null, null, LetterInputMethod.None);
+        isZooming = true;
+    }
+
+    public void NotifyImageNotZoom()
+    {
+        if (!isZooming)
+            return;
+
+        isZooming = false;
     }
 
     private void ResetHelp()
@@ -389,8 +403,7 @@ public class GameManager : MonoBehaviour
     private IEnumerator WordCompleted()
     {
         isPlaying = false;
-        wordPresenter.PlayAudio();
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(1.5f);
 
         currentWordIndex++;
         if (currentWordIndex < words.Count)

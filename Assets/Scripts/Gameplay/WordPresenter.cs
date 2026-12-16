@@ -53,6 +53,8 @@ public class WordPresenter : MonoBehaviour
 
     private void OpenZoom()
     {
+        Debug.Log("Open zoom");
+
         if (current == null || current.image == null) return;
 
         GameManager.Instance.NotifyImageZoom();
@@ -66,5 +68,9 @@ public class WordPresenter : MonoBehaviour
             PlayAudio();
     }
 
-    private void CloseZoom() => zoomPanel.SetActive(false);
+    private void CloseZoom()
+    {
+        GameManager.Instance.NotifyImageNotZoom();
+        zoomPanel.SetActive(false);
+    }
 }

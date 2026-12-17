@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 719519877035298399}
   - component: {fileID: 5422415291024567199}
   - component: {fileID: 3945856692801955888}
+  - component: {fileID: 5122392606568779657}
   m_Layer: 5
   m_Name: DeleteButton
   m_TagString: Untagged
@@ -121,6 +122,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5122392606568779657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 43371283796086579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &139736123067099027
 GameObject:
   m_ObjectHideFlags: 0
@@ -272,6 +285,7 @@ GameObject:
   - component: {fileID: 74810065030598678}
   - component: {fileID: 879285662208397012}
   - component: {fileID: 2473164045766014745}
+  - component: {fileID: 8888322241827846594}
   m_Layer: 5
   m_Name: LessonAdminRow
   m_TagString: Untagged
@@ -424,6 +438,18 @@ MonoBehaviour:
   titleText: {fileID: 2497719940837879498}
   subtitleText: {fileID: 4734331595972244228}
   deleteButton: {fileID: 3945856692801955888}
+--- !u!114 &8888322241827846594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3846440004926051642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &4956334476330500711
 GameObject:
   m_ObjectHideFlags: 0

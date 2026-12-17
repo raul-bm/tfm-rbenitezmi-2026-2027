@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6012283612564003219}
   - component: {fileID: 4269051888042569198}
   - component: {fileID: 5683449143037503915}
+  - component: {fileID: 1780923290127274539}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -134,6 +135,18 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &1780923290127274539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864394266952403073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &1779695698943869273
 GameObject:
   m_ObjectHideFlags: 0
@@ -284,6 +297,7 @@ GameObject:
   - component: {fileID: 3138001181201760625}
   - component: {fileID: 1795638223348057821}
   - component: {fileID: 529564023819675711}
+  - component: {fileID: 1436280172432485912}
   m_Layer: 5
   m_Name: PrevButton
   m_TagString: Untagged
@@ -405,6 +419,18 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &1436280172432485912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2149990874569115931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &3156081477819232073
 GameObject:
   m_ObjectHideFlags: 0
@@ -458,6 +484,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Paginator
   prevButton: {fileID: 1795638223348057821}
   nextButton: {fileID: 4269051888042569198}
+  prevImageButton: {fileID: 0}
+  nextImageButton: {fileID: 0}
   pageText: {fileID: 722619553272587318}
 --- !u!1 &5055909627098002866
 GameObject:

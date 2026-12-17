@@ -49,6 +49,7 @@ public class WordPresenter : MonoBehaviour
         wordAudioSource.Stop();
         wordAudioSource.clip = current.audio;
         wordAudioSource.Play();
+        AudioService.Instance.DownMusicVolumeWhenTalk(current.audio.length + 0.3f);
     }
 
     private void OpenZoom()

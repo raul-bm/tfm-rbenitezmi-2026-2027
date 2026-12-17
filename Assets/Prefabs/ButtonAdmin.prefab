@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2304851617249642939}
   - component: {fileID: 8176295825733254860}
   - component: {fileID: 3712122373635303419}
+  - component: {fileID: 1435869134017960075}
   m_Layer: 5
   m_Name: ButtonAdmin
   m_TagString: Untagged
@@ -121,6 +122,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1435869134017960075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 655545299047864182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &2471088581059492835
 GameObject:
   m_ObjectHideFlags: 0

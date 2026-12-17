@@ -242,6 +242,8 @@ public class GameManager : MonoBehaviour
         hintedLetter.SetHint(true);
         helpLevel = 1;
 
+        AudioService.Instance.Play(SoundEffects.Hint);
+
         ReportAction(ActionType.Hint, hintedLetter, hintedSpace, LetterInputMethod.None);
     }
 
@@ -388,6 +390,9 @@ public class GameManager : MonoBehaviour
     {
         space.isOccupied = true;
         letter.LockInto(space);
+
+        AudioService.Instance.Play(SoundEffects.Correct);
+
         if (selectedLetter == letter) ClearSelection();
 
         lettersPlaced++;

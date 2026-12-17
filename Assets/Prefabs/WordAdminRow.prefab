@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6180459667229573168}
   - component: {fileID: 378734252314274272}
   - component: {fileID: 4861133234731443765}
+  - component: {fileID: 5760061856501609773}
   m_Layer: 5
   m_Name: DeleteButton
   m_TagString: Untagged
@@ -121,6 +122,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5760061856501609773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3164769731414886667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &3530258145474699623
 GameObject:
   m_ObjectHideFlags: 0
@@ -133,6 +146,7 @@ GameObject:
   - component: {fileID: 9093421887943011455}
   - component: {fileID: 7895829381391652155}
   - component: {fileID: 6933245213178999972}
+  - component: {fileID: 6794652190121413072}
   m_Layer: 5
   m_Name: EditButton
   m_TagString: Untagged
@@ -242,6 +256,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &6794652190121413072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3530258145474699623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &5202949384757392642
 GameObject:
   m_ObjectHideFlags: 0
@@ -489,6 +515,7 @@ GameObject:
   - component: {fileID: 4583196216170239311}
   - component: {fileID: 5838057941160357323}
   - component: {fileID: 4145814287586020769}
+  - component: {fileID: 5012599441088878945}
   m_Layer: 5
   m_Name: WordAdminRow
   m_TagString: Untagged
@@ -647,6 +674,18 @@ MonoBehaviour:
   photoFitter: {fileID: 0}
   photoFrame: {fileID: 0}
   initialText: {fileID: 0}
+--- !u!114 &5012599441088878945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7286496620484510880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &7425781502617690566
 GameObject:
   m_ObjectHideFlags: 0

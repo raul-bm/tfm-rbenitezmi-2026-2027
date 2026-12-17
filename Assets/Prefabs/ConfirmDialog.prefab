@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 436080303637056462}
   - component: {fileID: 484592760613855804}
   - component: {fileID: 3556099512167758580}
+  - component: {fileID: 6929306224834281121}
   m_Layer: 5
   m_Name: BtnYes
   m_TagString: Untagged
@@ -121,6 +122,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &6929306224834281121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900189397387943713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &1888489905253768808
 GameObject:
   m_ObjectHideFlags: 0
@@ -714,6 +727,7 @@ GameObject:
   - component: {fileID: 157802285100558794}
   - component: {fileID: 4364106839085740603}
   - component: {fileID: 6249820103933626081}
+  - component: {fileID: 516486162549150960}
   m_Layer: 5
   m_Name: BtnNo
   m_TagString: Untagged
@@ -823,3 +837,15 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &516486162549150960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8742415038581798533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound

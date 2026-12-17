@@ -424,6 +424,7 @@ GameObject:
   - component: {fileID: 1785318583141858964}
   - component: {fileID: 8174634464156392566}
   - component: {fileID: 257868319037775946}
+  - component: {fileID: 809280949986031724}
   m_Layer: 5
   m_Name: SessionRow
   m_TagString: Untagged
@@ -551,3 +552,15 @@ MonoBehaviour:
   numberText: {fileID: 4594531564771204334}
   dateText: {fileID: 8136189573863316676}
   lessonText: {fileID: 6104253937789307719}
+--- !u!114 &809280949986031724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9174307430925775277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound

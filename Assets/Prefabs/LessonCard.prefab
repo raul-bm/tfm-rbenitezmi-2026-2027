@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 5565849463571954611}
   - component: {fileID: 7046188193562759626}
   - component: {fileID: 494395023248542158}
+  - component: {fileID: 2473489515809968739}
   m_Layer: 5
   m_Name: LessonCard
   m_TagString: Untagged
@@ -275,6 +276,18 @@ MonoBehaviour:
   titleText: {fileID: 1548708314676400887}
   subtitleText: {fileID: 1821441381851629642}
   button: {fileID: 7046188193562759626}
+--- !u!114 &2473489515809968739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6966820389921152551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517e1c9b874d3604588f445c4c69ff25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &7303676081540236976
 GameObject:
   m_ObjectHideFlags: 0

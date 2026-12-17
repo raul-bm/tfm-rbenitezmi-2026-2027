@@ -81,20 +81,17 @@ public class SessionRecorder : MonoBehaviour
         action.time = Time.time - sessionStartTime;
         currentWord.actions.Add(action);
 
-        float wordTime = Time.time - wordStartTime;
+        if (!currentWord.completed)
+            currentWord.duration = Time.time - wordStartTime;
 
         if (action.type == ActionType.WordCompleted)
         {
             currentWord.completed = true;
-            currentWord.duration = wordTime;
             SaveSession();
             UpdateDifficulty();
         }
         else if (action.type == ActionType.ExitGame)
         {
-            if (!currentWord.completed)
-                currentWord.duration = action.time;
-
             SaveSession();
         }
     }
@@ -115,7 +112,12 @@ public class SessionRecorder : MonoBehaviour
 
     private void SaveSession()
     {
-        currentSession.duration = Time.time - sessionStartTime;
+        float total = 0f;
+
+        foreach (WordRecord word in currentSession.words)
+            total += word.duration;
+
+        currentSession.duration = total;
         currentSession.hintDelayTimeAtEnd = currentHintDelay;
         historyService.SaveOrUpdateSession(playerId, currentSession);
     }

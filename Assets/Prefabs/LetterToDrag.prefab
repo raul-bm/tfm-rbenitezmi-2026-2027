@@ -230,7 +230,7 @@ MonoBehaviour:
   letterText: {fileID: 8273239741578915246}
   dragOffsetY: 60
   normalColor: {r: 0.9411765, g: 0.78431374, b: 0.5411765, a: 1}
-  selectedColor: {r: 1, g: 0.8705511, b: 0.4575472, a: 1}
+  selectedColor: {r: 0.9647059, g: 1, b: 0.29803923, a: 1}
   hintColor: {r: 0.53733534, g: 0.78878516, b: 0.990566, a: 1}
   lockedColor: {r: 0.3529412, g: 0.8392157, b: 0.37254903, a: 1}
 --- !u!225 &2014882480108337863

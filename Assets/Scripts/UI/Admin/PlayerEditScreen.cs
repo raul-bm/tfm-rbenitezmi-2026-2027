@@ -17,6 +17,8 @@ public class PlayerEditScreen : MonoBehaviour
     [SerializeField] private Button saveButton;
     [SerializeField] private Button cancelButton;
 
+    [SerializeField] private PlayerLifeTagToggles playerLifeTagToggles;
+
     private PlayerProfile editingPlayer;
     private Texture2D newPhoto;
     private Sprite shownPhoto;
@@ -29,6 +31,8 @@ public class PlayerEditScreen : MonoBehaviour
         cameraButton.onClick.AddListener(() => imagePicker.CaptureFromCamera(OnPhotoReady));
         saveButton.onClick.AddListener(Save);
         cancelButton.onClick.AddListener(Cancel);
+
+        playerLifeTagToggles.Changed += OnTagsChanged;
     }
 
     public void Open(string playerId)
@@ -46,6 +50,7 @@ public class PlayerEditScreen : MonoBehaviour
     private void OnEnable()
     {
         nameField.SetTextWithoutNotify(editingPlayer.name);
+        playerLifeTagToggles.SetTags(editingPlayer.playerLifeTags);
         ShowPhoto(playerService.LoadPhoto(editingPlayer));
         newPhoto = null;
         areThereChanges = false;
@@ -94,6 +99,7 @@ public class PlayerEditScreen : MonoBehaviour
     private void Save()
     {
         editingPlayer.name = nameField.text.Trim();
+        editingPlayer.playerLifeTags = playerLifeTagToggles.GetTags();
 
         if (newPhoto != null)
             editingPlayer.photoRoute = playerService.SavePhotoFile(editingPlayer.id, newPhoto);
@@ -119,5 +125,10 @@ public class PlayerEditScreen : MonoBehaviour
             return;
 
         fitter.aspectRatio = sprite.rect.width / sprite.rect.height;
+    }
+
+    private void OnTagsChanged()
+    {
+        areThereChanges = true;
     }
 }

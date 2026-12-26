@@ -17,11 +17,15 @@ public class PlayerMenuScreen : MonoBehaviour
     [SerializeField] private Button selectLessonButton;
     [SerializeField] private Button changePlayerButton;
 
+    [SerializeField] private Button albumButton;
+    [SerializeField] private AlbumLessonsScreen albumScreen;
+
     private void Awake()
     {
         playRandomButton.onClick.AddListener(PlayRandomLesson);
         selectLessonButton.onClick.AddListener(() => navigator.Push(lessonSelectScreen));
         changePlayerButton.onClick.AddListener(ChangePlayer);
+        albumButton.onClick.AddListener(OpenAlbum);
     }
 
     private void OnEnable()
@@ -39,7 +43,8 @@ public class PlayerMenuScreen : MonoBehaviour
 
     private void PlayRandomLesson()
     {
-        List<LessonEntry> lessons = LessonEntry.ListLessonsAvailable(GameSession.CurrentPlayerId, catalog, lessonService);
+        List<PlayerLifeTag> playerLifeTags = playerService.GetPlayerLifeTags(GameSession.CurrentPlayerId);
+        List<LessonEntry> lessons = LessonEntry.ListLessonsAvailable(GameSession.CurrentPlayerId, playerLifeTags, catalog, lessonService);
 
         if (lessons.Count == 0)
             return;
@@ -66,5 +71,11 @@ public class PlayerMenuScreen : MonoBehaviour
     {
         GameSession.ClearPlayer();
         navigator.ShowFirst(whoPlaysScreen);
+    }
+
+    private void OpenAlbum()
+    {
+        albumScreen.Open();
+        navigator.Push(albumScreen.gameObject);
     }
 }

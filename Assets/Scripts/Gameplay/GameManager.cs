@@ -19,6 +19,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text progressText;
     [SerializeField] private Button exitButton;
     [SerializeField] private ConfirmDialog confirmDialog;
+    [SerializeField] private PlayerStorageService playerService;
 
     [Header("Prefabs")]
     [SerializeField] private LetterSpace letterSpacePrefab;
@@ -32,6 +33,10 @@ public class GameManager : MonoBehaviour
     [Header("Esparcido de letras")]
     [SerializeField] private float letterSpacing = 30f;
 
+    [Header("Palabra completada")]
+    [SerializeField] private TMP_Text completedWordMessageText;
+    [SerializeField] private float completedWordSeconds = 1.5f;
+
     [Header("Solo para probar la escena sin pasar por el menú")]
     [SerializeField] private string[] testWords = { "SOL", "CASA", "MESA" };
 
@@ -39,6 +44,7 @@ public class GameManager : MonoBehaviour
     public event System.Action<ActionRecord> ActionHappened;
 
     private const int MaxWordLength = 7;
+    private static readonly string[] completedWordMessages = { "¡Muy bien!", "Perfecto", "Así es", "Continúa así" };
 
     private readonly List<PlayableWord> words = new List<PlayableWord>();
     private readonly List<LetterSpace> activeSpaces = new List<LetterSpace>();
@@ -76,17 +82,25 @@ public class GameManager : MonoBehaviour
     private IEnumerator LoadLessonAndStart()
     {
         words.Clear();
+        List<PlayerLifeTag> playerLifeTags = playerService.GetPlayerLifeTags(GameSession.CurrentPlayerId);
 
         if(GameSession.PreloadedLesson != null)
         {
             foreach (PreloadedWord w in GameSession.PreloadedLesson.words)
-                words.Add(new PlayableWord(w.text, w.image, w.audio));
+            {
+                if (PlayerLifeTagFilter.IsForPlayer(w.playerLifeTags, playerLifeTags))
+                    words.Add(new PlayableWord(w.text, w.image, w.audio));
+            }
+                
         }
         else if(GameSession.CustomLesson != null)
         {
             yield return mediaCache.PreloadLesson(GameSession.CustomLesson, null);
             foreach (WordItemData w in GameSession.CustomLesson.words)
-                words.Add(new PlayableWord(w.text, mediaCache.GetSprite(w.id), mediaCache.GetAudio(w.id)));
+            {
+                if (PlayerLifeTagFilter.IsForPlayer(w.playerLifeTags, playerLifeTags))
+                    words.Add(new PlayableWord(w.text, mediaCache.GetSprite(w.id), mediaCache.GetAudio(w.id)));
+            }
         }
         else
         {
@@ -95,6 +109,12 @@ public class GameManager : MonoBehaviour
         }
 
         words.RemoveAll(w => w.text.Length == 0 || w.text.Length > MaxWordLength);
+
+        if(GameSession.PreloadedLesson != null && words.Count > LessonEntry.MaxWordsPerSession)
+        {
+            Shuffle(words);
+            words.RemoveRange(LessonEntry.MaxWordsPerSession, words.Count - LessonEntry.MaxWordsPerSession);
+        }
 
         List<PlayableWord> ordered = words.OrderBy(w => w.text.Length).ToList();
         words.Clear();
@@ -408,17 +428,32 @@ public class GameManager : MonoBehaviour
     private IEnumerator WordCompleted()
     {
         isPlaying = false;
-        yield return new WaitForSeconds(1.5f);
+
+        foreach (LetterToDrag letter in activeLetters)
+            letter.Completed();
+
+        completedWordMessageText.text = completedWordMessages[currentWordIndex % completedWordMessages.Length];
+        completedWordMessageText.gameObject.SetActive(true);
+
+        yield return new WaitForSeconds(0.5f);
+
+        //wordPresenter.PlayAudio();
+
+        float seconds = completedWordSeconds;
+        //AudioClip wordAudio = words[currentWordIndex].audio;
+
+        //if (wordAudio != null)
+            //seconds = Mathf.Max(seconds, wordAudio.length + 0.5f);
+
+        yield return new WaitForSeconds(seconds);
 
         currentWordIndex++;
         if (currentWordIndex < words.Count)
-        {
             StartWord();
-        }
         else
         {
             ClearLevel();
-            lessonCompleteUI.Show(words.Count);
+            lessonCompleteUI.Show();
         }
     }
 
@@ -460,6 +495,7 @@ public class GameManager : MonoBehaviour
     {
         ClearSelection();
         ClearHintVisuals();
+        completedWordMessageText.gameObject.SetActive(false);
         DestroyChildren(letterSpaces);
 
         foreach (RectTransform zone in letterZones)

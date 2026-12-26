@@ -88,6 +88,7 @@ public class SessionRecorder : MonoBehaviour
         {
             currentWord.completed = true;
             SaveSession();
+            AlbumStorageService.AddCompletedWord(playerId, currentWord.word);
             UpdateDifficulty();
         }
         else if (action.type == ActionType.ExitGame)

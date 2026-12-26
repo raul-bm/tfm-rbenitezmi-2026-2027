@@ -77,6 +77,7 @@ public class SessionRecord
 
     public DateTime StartDate => DateTime.Parse(startedAt, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind);
     public int WordsCompleted => words.Count(w => w.completed);
+    public bool IsFinished => lessonWordCount > 0 && WordsCompleted == lessonWordCount;
     public int Errors => words.Sum(w => w.Errors);
     public float AverageWordTime => WordsCompleted == 0 ? 0f : words.Where(w => w.completed).Average(w => w.duration);
     public float PercentWithoutHelp => words.Count == 0 ? 0f : 100f * words.Count(w => w.Result == WordResult.NoHelp) / words.Count;

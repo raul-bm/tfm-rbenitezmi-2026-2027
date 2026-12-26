@@ -11,6 +11,7 @@ public class PlayerProfile
     public string photoRoute = "";
     public float hintDelay = DefaultHintDelay;
     public int lastSessionNumber;
+    public List<PlayerLifeTag> playerLifeTags = new List<PlayerLifeTag>();
 
     public float AutoPlaceDelay => hintDelay * 2f;
 

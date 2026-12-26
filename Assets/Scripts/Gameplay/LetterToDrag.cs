@@ -18,6 +18,7 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     [SerializeField] private Color lockedColor;
 
 
+
     public char letterAssociated {  get; private set; }
     public int letterIndex { get; private set; }
     public bool isLocked { get; private set; }
@@ -190,5 +191,26 @@ public class LetterToDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         }
 
         rect.anchoredPosition = basePos;
+    }
+
+    public void Completed()
+    {
+        StartCoroutine(CompletedRoutine());
+    }
+
+    private IEnumerator CompletedRoutine()
+    {
+        float duration = 0.4f;
+        float elapsed = 0f;
+
+        while(elapsed < duration)
+        {
+            float t = Mathf.SmoothStep(0f, 1f, elapsed / duration);
+            transform.localScale = Vector3.one * Mathf.Lerp(1f, 1.15f, t);
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        transform.localScale = Vector3.one * 1.15f;
     }
 }

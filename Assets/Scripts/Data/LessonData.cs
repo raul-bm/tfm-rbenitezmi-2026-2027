@@ -8,6 +8,7 @@ public class WordItemData
     public string text;
     public string imageRoute;
     public string audioRoute;
+    public List<PlayerLifeTag> playerLifeTags = new List<PlayerLifeTag>();
 }
 
 [Serializable]

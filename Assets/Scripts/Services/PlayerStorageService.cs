@@ -67,6 +67,7 @@ public class PlayerStorageService : MonoBehaviour
         {
             saved.name = player.name;
             saved.photoRoute = player.photoRoute;
+            saved.playerLifeTags = player.playerLifeTags;
         }
 
         SaveAll(db);
@@ -137,6 +138,7 @@ public class PlayerStorageService : MonoBehaviour
 
         historyService.DeleteHistory(playerId);
         lessonService.DeleteAllLessonsOfPlayer(playerId);
+        AlbumStorageService.DeleteAlbum(playerId);
 
         if (GameSession.CurrentPlayerId == playerId)
             GameSession.ClearPlayer();
@@ -157,5 +159,15 @@ public class PlayerStorageService : MonoBehaviour
 
         PlayerPrefs.SetInt(DefaultPlayerKeyPlayerPrefs, 1);
         PlayerPrefs.Save();
+    }
+
+    public List<PlayerLifeTag> GetPlayerLifeTags(string playerId)
+    {
+        PlayerProfile player = GetPlayer(playerId);
+
+        if(player == null)
+            return new List<PlayerLifeTag>();
+
+        return player.playerLifeTags;
     }
 }

@@ -21,6 +21,8 @@ public class PlayerProfileScreen : MonoBehaviour
     [SerializeField] private GameObject emptyMessage;
 
     [SerializeField] private SessionDetailScreen sessionDetailScreen;
+    [SerializeField] private Button evolutionButton;
+    [SerializeField] private EvolutionScreen evolutionScreen;
 
     private string playerId;
     private List<SessionRecord> sessions = new List<SessionRecord>();
@@ -29,6 +31,7 @@ public class PlayerProfileScreen : MonoBehaviour
     {
         backButton.onClick.AddListener(() => navigator.Pop());
         exportButton.onClick.AddListener(ExportAll);
+        evolutionButton.onClick.AddListener(OpenEvolution);
     }
 
     public void Open(string id)
@@ -70,6 +73,7 @@ public class PlayerProfileScreen : MonoBehaviour
 
 
         exportButton.interactable = sessions.Count > 0;
+        evolutionButton.interactable = sessions.Count > 0;
     }
 
     private void ShowPage()
@@ -96,6 +100,12 @@ public class PlayerProfileScreen : MonoBehaviour
     {
         sessionDetailScreen.Open(playerId, sessionNumber);
         navigator.Push(sessionDetailScreen.gameObject);
+    }
+
+    private void OpenEvolution()
+    {
+        evolutionScreen.Open(playerId);
+        navigator.Push(evolutionScreen.gameObject);
     }
 
     private void ExportAll()

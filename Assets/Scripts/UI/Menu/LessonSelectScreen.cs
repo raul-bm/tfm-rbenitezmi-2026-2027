@@ -13,6 +13,7 @@ public class LessonSelectScreen : MonoBehaviour
     [SerializeField] private LessonCardUI[] cards;
     [SerializeField] private GameObject row2;
     [SerializeField] private Paginator paginator;
+    [SerializeField] private PlayerStorageService playerService;
 
     private List<LessonEntry> lessons = new List<LessonEntry>();
 
@@ -23,7 +24,8 @@ public class LessonSelectScreen : MonoBehaviour
 
     private void OnEnable()
     {
-        lessons = LessonEntry.ListLessonsAvailable(GameSession.CurrentPlayerId, catalog, lessonService);
+        List<PlayerLifeTag> playerLifeTags = playerService.GetPlayerLifeTags(GameSession.CurrentPlayerId);
+        lessons = LessonEntry.ListLessonsAvailable(GameSession.CurrentPlayerId, playerLifeTags, catalog, lessonService);
 
         paginator.Setup(lessons.Count, cards.Length, ShowPage);
         ShowPage();

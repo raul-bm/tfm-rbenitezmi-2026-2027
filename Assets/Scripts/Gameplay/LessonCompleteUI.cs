@@ -7,6 +7,8 @@ public class LessonCompleteUI : MonoBehaviour
     [SerializeField] private TMP_Text messageText;
     [SerializeField] private Button anotherLessonButton;
     [SerializeField] private Button menuButton;
+    [SerializeField] private PlayerStorageService playerService;
+    [SerializeField] private HistoryStorageService historyService;
 
     private void Awake()
     {
@@ -22,10 +24,20 @@ public class LessonCompleteUI : MonoBehaviour
         });
     }
 
-    public void Show(int wordsCompleted)
+    public void Show()
     {
-        messageText.text = $"¡Muy bien!\nHas completado {wordsCompleted} palabras.";
+        messageText.text = GetMessage();
         transform.SetAsLastSibling();
         gameObject.SetActive(true);
+    }
+
+    private string GetMessage()
+    {
+        PlayerProfile player = playerService.GetPlayer(GameSession.CurrentPlayerId);
+
+        if (player == null)
+            return "¡Muy bien!\nHas completado todas las palabras.";
+
+        return SessionMessageService.CreateMessage(player.name, historyService.GetSessions(player.id));
     }
 }

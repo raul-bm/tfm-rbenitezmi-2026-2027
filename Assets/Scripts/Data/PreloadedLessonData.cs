@@ -8,6 +8,7 @@ public class PreloadedWord
     public string text;
     public Sprite image;
     public AudioClip audio;
+    public List<PlayerLifeTag> playerLifeTags = new List<PlayerLifeTag>();
 }
 
 [CreateAssetMenu(fileName = "Lesson_", menuName = "TFM/Leccion Precargada")]

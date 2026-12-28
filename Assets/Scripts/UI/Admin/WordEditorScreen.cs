@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -19,6 +20,7 @@ public class WordEditorScreen : MonoBehaviour
 
     [Header("Palabra")]
     [SerializeField] private TMP_InputField wordField;
+    [SerializeField] private PlayerLifeTagToggles playerLifeTagToggles; 
 
     [Header("Imagen")]
     [SerializeField] private Image wordImage;
@@ -61,6 +63,7 @@ public class WordEditorScreen : MonoBehaviour
         playButton.onClick.AddListener(OnPlayClicked);
         saveButton.onClick.AddListener(Save);
         cancelButton.onClick.AddListener(Cancel);
+        playerLifeTagToggles.Changed += OnTagsChanged;
     }
 
     private void OnEnable()
@@ -86,6 +89,8 @@ public class WordEditorScreen : MonoBehaviour
             wordField.SetTextWithoutNotify("");
             ShowImage(null);
         }
+
+        ShowLifeTags(word);
 
         hasChanges = false;
         UpdateAudioUI();
@@ -286,6 +291,9 @@ public class WordEditorScreen : MonoBehaviour
 
         word.text = wordField.text;
 
+        if (lesson.IsGeneral())
+            word.playerLifeTags = playerLifeTagToggles.GetTags();
+
         if (newImage != null)
             word.imageRoute = lessonService.SaveImageFile(lessonId, word.id, newImage);
 
@@ -305,5 +313,22 @@ public class WordEditorScreen : MonoBehaviour
         }
 
         confirmDialog.Show("¿Salir sin guardar los cambios?", () => navigator.Pop());
+    }
+
+    private void ShowLifeTags(WordItemData word)
+    {
+        LessonData lesson = lessonService.GetLesson(lessonId);
+        bool isLessonGeneral = lesson != null && lesson.IsGeneral();
+        playerLifeTagToggles.gameObject.SetActive(isLessonGeneral);
+
+        if (word != null)
+            playerLifeTagToggles.SetTags(word.playerLifeTags);
+        else
+            playerLifeTagToggles.SetTags(new List<PlayerLifeTag>());
+    }
+
+    private void OnTagsChanged()
+    {
+        hasChanges = true;
     }
 }

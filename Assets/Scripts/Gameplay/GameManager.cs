@@ -521,7 +521,7 @@ public class GameManager : MonoBehaviour
         confirmDialog.Show("¿Quieres salir de la lección?", () =>
         {
             ReportAction(ActionType.ExitGame, null, null, LetterInputMethod.None);
-            GameSession.MenuStartScreen = MenuScreen.LessonSelect;
+            GameSession.MenuStartScreen = MenuScreen.PlayerMenu;
             SceneLoader.LoadMainMenu();
         });
     }

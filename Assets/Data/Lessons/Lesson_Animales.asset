@@ -16,49 +16,49 @@ MonoBehaviour:
   words:
   - text: PEZ
     image: {fileID: 4956389334022642783, guid: 0c618cf284edbbb4dbc6967ada50080b, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: aed7850d43716264d9b38a63e09d5d7b, type: 3}
     playerLifeTags: 
   - text: GATO
     image: {fileID: -5155329453913746789, guid: caaecf67ad7c71348999e50235438b7d, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 2d6e9726be762d9419001a13782224f0, type: 3}
     playerLifeTags: 
   - text: VACA
     image: {fileID: -5850107864648418528, guid: fc5ec25023ccbb04fab409678e28328f, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 87bd9562a6678794cad39825de109026, type: 3}
     playerLifeTags: 
   - text: PATOS
     image: {fileID: 369504701382012909, guid: 3942c181c339a3a438c13484e9e90dba, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 8a958761e9b95b7498cf526a328c0ec4, type: 3}
     playerLifeTags: 
   - text: PERRO
     image: {fileID: -263223404332866493, guid: 7ecfe6e8e16a9514db56b3e370319e0f, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b5f821bcb8093564a997dd712e00f86a, type: 3}
     playerLifeTags: 
   - text: OVEJA
     image: {fileID: 6803641503067638362, guid: 83ccdf112a84a2c49ab10e3580cc5464, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 2367ab60b4e9c1b4cb19fb61bc2e8658, type: 3}
     playerLifeTags: 
   - text: BURRO
     image: {fileID: -1649024043432227468, guid: 1a11d108b399d984fa900e2fc3fc6f0b, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 97231252ba69e2e43ac9b411afe1ebcc, type: 3}
     playerLifeTags: 
   - text: CONEJO
     image: {fileID: 8531308680984915293, guid: 640fef9ca13cf26489fd84697c742771, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 98f7c81037ded9845ae30a195304c9a5, type: 3}
     playerLifeTags: 
   - text: CABALLO
     image: {fileID: -8012410325477036581, guid: e6b3b20441b257a44a5681fff6f4d1de, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 13ac408151ceaf74783736d8e0091758, type: 3}
     playerLifeTags: 
   - text: GALLINA
     image: {fileID: -8397991394971173692, guid: 15130b17e770eab47a1a0fd183c1a27d, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 32df803f8e3560549894d05142fbc3be, type: 3}
     playerLifeTags: 
   - text: PULPO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -7446523065305442723, guid: 8de5b3016ad6c6749a080c00d436f1f0, type: 3}
+    audio: {fileID: 8300000, guid: 0fef4c1ed26e7214b966a584a2927cbb, type: 3}
     playerLifeTags: 02000000
   - text: GAVIOTA
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 7708125356887064930, guid: fe1b7f893fd21f3499c447b716abd4ad, type: 3}
+    audio: {fileID: 8300000, guid: 404bc33543a4358488ee3899a5565c75, type: 3}
     playerLifeTags: 02000000

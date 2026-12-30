@@ -16,77 +16,77 @@ MonoBehaviour:
   words:
   - text: BAR
     image: {fileID: 5156776694448688124, guid: cd63031bdf377354595359309b80a040, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 9e580492fc98ecd44b3d8d536115bbba, type: 3}
     playerLifeTags: 
   - text: BUS
     image: {fileID: 1223958431475000254, guid: 78c62a88f0501a6429236b61dcb3fddf, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 73b81c1f9b5506e44ad8072e444a5247, type: 3}
     playerLifeTags: 00000000
   - text: TAXI
     image: {fileID: 3909567947608573584, guid: d352c1524fc35e545af8aba944d434f1, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 761fc2575bc8dae4788f48d754fd00f3, type: 3}
     playerLifeTags: 00000000
   - text: CALLE
     image: {fileID: 6371393866465410784, guid: 8697957c1e5e56649aeb81da36476011, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 9ddd1fd1ca240f1469767009d853fa4a, type: 3}
     playerLifeTags: 
   - text: COCHE
     image: {fileID: -4096625260028977585, guid: 252ae2948bebac145872c5fc95da4854, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b1d0aba90452e944c9e0e1edc993c6d6, type: 3}
     playerLifeTags: 
   - text: PLAZA
     image: {fileID: 7388700788796767665, guid: ec30c2a1c856c3547a3c05428649e7b5, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 3a00df6adf67f114aaaf5cd45b8b824b, type: 3}
     playerLifeTags: 
   - text: BANCO
     image: {fileID: -902982901966222709, guid: 69c4565fb87d6c54c89f2f9d8200e473, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 7be81ec4da23d8f47a99799f318604bb, type: 3}
     playerLifeTags: 
   - text: TIENDA
     image: {fileID: 2424874451291235672, guid: 3f58646b5938ca94dbcd24011602ff67, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: bd685a69521042f45980d21eaeae86bb, type: 3}
     playerLifeTags: 
   - text: PARQUE
     image: {fileID: -2194017093396156155, guid: f93ee63fa9ca50344820ec6d8eb9649b, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 85f51e33b7bc69f4daa06d0ae22621f9, type: 3}
     playerLifeTags: 
   - text: FUENTE
     image: {fileID: -5253238463223486848, guid: e2287d3b2bda0d542996859c55f4d89e, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 7967956b138ce4342842a17e2870b8eb, type: 3}
     playerLifeTags: 
   - text: IGLESIA
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 6747368821882155597, guid: 3efbd8d4211ea254da1d568bc0c6cb18, type: 3}
+    audio: {fileID: 8300000, guid: 2d91dc7caa144da4aa173d7d0e1bdb88, type: 3}
     playerLifeTags: 
   - text: ESCUELA
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -8051832280551223047, guid: 63cec1ec0081a724abcefd946be4084b, type: 3}
+    audio: {fileID: 8300000, guid: f682ef1472d1cb049971c787b3daca18, type: 3}
     playerLifeTags: 
   - text: METRO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 5295862396592545331, guid: 3b11e89d08bddab4691fa7e94ae47269, type: 3}
+    audio: {fileID: 8300000, guid: 565f2b106a7afb4409e3bba9af6cbdae, type: 3}
     playerLifeTags: 00000000
   - text: POZO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -7615055206117316112, guid: 95cfd510d856250439adf22e0351d8ab, type: 3}
+    audio: {fileID: 8300000, guid: 7df2d136f59c2f847a80086f679df5e3, type: 3}
     playerLifeTags: 01000000
   - text: HUERTO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 7025591487900570302, guid: 8bab2919550f1a64a858c5ab75f75165, type: 3}
+    audio: {fileID: 8300000, guid: 232d6506d79bd6040acf4c86d9071ac0, type: 3}
     playerLifeTags: 01000000
   - text: TRACTOR
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 6124448547508259807, guid: 78412b119ab699c43afd7ba52957119e, type: 3}
+    audio: {fileID: 8300000, guid: 57c28fd57a129a24998577f1bb91e66b, type: 3}
     playerLifeTags: 01000000
   - text: PLAYA
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -2628965121240403265, guid: 031fc1e56f238fb4aaf64ebaa5c327eb, type: 3}
+    audio: {fileID: 8300000, guid: e8992f4051dea6748b3f9f62b91eef8d, type: 3}
     playerLifeTags: 02000000
   - text: BARCO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -2146297966566544663, guid: 1082cd50dccc08948a6d074b04ca8c31, type: 3}
+    audio: {fileID: 8300000, guid: db1d46f7741ac9048bb3e1c6fd292aaf, type: 3}
     playerLifeTags: 02000000
   - text: PUERTO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 8399269282961036844, guid: a157da84b3dc048428ef4059a432baca, type: 3}
+    audio: {fileID: 8300000, guid: 60fac2859e4be28479ad7e572a4cad3a, type: 3}
     playerLifeTags: 02000000

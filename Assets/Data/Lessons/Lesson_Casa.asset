@@ -16,53 +16,53 @@ MonoBehaviour:
   words:
   - text: CAMA
     image: {fileID: 3269279359094584176, guid: 131360c2baa67c846963b1adce0c7129, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 035b2108e65277c4eaccf3ad1a627919, type: 3}
     playerLifeTags: 
   - text: MESA
     image: {fileID: -7473354087148204023, guid: a78b2850d0ec74c4abf3c853f4d243c2, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 5daa33ff5287ea24c9de026f1891ff09, type: 3}
     playerLifeTags: 
   - text: SILLA
     image: {fileID: -1292347149522809311, guid: 3604a02cba0a45941bf110ce66cca10f, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: e81f26acae0d6af4b84968c4559eede3, type: 3}
     playerLifeTags: 
   - text: RELOJ
     image: {fileID: -8997582628397930837, guid: 35bd3e447c08bf34c965f45e0f97e01e, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: d24228205f5ecf144880b5c6361b995b, type: 3}
     playerLifeTags: 
   - text: DUCHA
     image: {fileID: -8926323741035739594, guid: 211c602dcb188b14289aee747fc4abf0, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 01dad9d9398072d48bedb4ba9c8b4794, type: 3}
     playerLifeTags: 
   - text: MARCO
     image: {fileID: -3019985028412158030, guid: fffbdb406f749c54a8021e4385d4b116, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 2dd52a78f6ccda44eb3d2cadd0f83b76, type: 3}
     playerLifeTags: 
   - text: LLAVES
     image: {fileID: 317529234716755673, guid: bdbd79a1ce00cdb4883dd577a7abe478, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: fffdc26c40e1076448d9dfb5a576256c, type: 3}
     playerLifeTags: 
   - text: ESPEJO
     image: {fileID: -6550897566918066470, guid: dcfe25d9f89cb7b4ba9cf64be3fe66d8, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 5e615f77afb40de408796429a9052bc2, type: 3}
     playerLifeTags: 
   - text: PUERTA
     image: {fileID: -6855218837941648915, guid: 992791157b60e4e49a271bd7e8331608, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b43422c0213f575499ff10d4ee75318e, type: 3}
     playerLifeTags: 
   - text: VENTANA
     image: {fileID: -1971908586885184288, guid: 94802a764767f06448464be65775ab1b, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 24c3d63ec132bd74996e79ba24ff6978, type: 3}
     playerLifeTags: 
   - text: HILO
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -853447764333726427, guid: c9397043d929f7744b1c166a37ba74ae, type: 3}
+    audio: {fileID: 8300000, guid: d1e493955a2152749855a00227e0b487, type: 3}
     playerLifeTags: 03000000
   - text: AGUJA
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: 2655666941636609910, guid: f86e49fde8ef1b443ab41b7f2794635d, type: 3}
+    audio: {fileID: 8300000, guid: 80c15eb3b7b6dc648bb94f4d86395765, type: 3}
     playerLifeTags: 03000000
   - text: DEDAL
-    image: {fileID: 0}
-    audio: {fileID: 0}
+    image: {fileID: -2064995571611784496, guid: f33b9e848bec89c4ab59310ae4f619ec, type: 3}
+    audio: {fileID: 8300000, guid: fbd5dd04c619da44994f99b3f6c3b850, type: 3}
     playerLifeTags: 03000000

@@ -16,41 +16,41 @@ MonoBehaviour:
   words:
   - text: BOTA
     image: {fileID: -1217511384916408052, guid: c5f30ecba24c3e34d9889f1899ae55b5, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 804c1b893d5b2a545a3dedcddf14c80f, type: 3}
     playerLifeTags: 
   - text: GAFAS
     image: {fileID: 7193215412660323359, guid: c1de2def6f9ae644e8c896519c2f2bb8, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 920fd9f002bf59346b63e83a7851dd6e, type: 3}
     playerLifeTags: 
   - text: GORRO
     image: {fileID: -1383257253876788927, guid: d0f1dfee7dbf1544d8870ac9bf5a84a3, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 7c19734798b5fb3429e5d667d43a547d, type: 3}
     playerLifeTags: 
   - text: FALDA
     image: {fileID: -5736605875320508919, guid: 1bcf80c42c31ecd44abe9fa072e3ba92, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 7568c4ac257f667409e9b16101975b25, type: 3}
     playerLifeTags: 
   - text: CAMISA
     image: {fileID: 2415765318968260191, guid: 96e69ac190d4bd34b9801bfd185fc5d2, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: bc11de1e15081b04d999b24339a752f3, type: 3}
     playerLifeTags: 
   - text: ZAPATO
     image: {fileID: -8450813098837797213, guid: de194ccb899667842bce1a715236c9f9, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: d60a7e2b5d631294894a1163aabfe60a, type: 3}
     playerLifeTags: 
   - text: ABRIGO
     image: {fileID: -2039678045974578555, guid: 49946068bb03ec64d88291af92d5d410, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 1c176ce9ad29b094ea3ea4215226231a, type: 3}
     playerLifeTags: 
   - text: JERSEY
     image: {fileID: 1024833355287595140, guid: 434afee6228837c4888f18b7059fdffc, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: cb1b78c99b9535c40be89caade496867, type: 3}
     playerLifeTags: 
   - text: BUFANDA
     image: {fileID: 635772835421618204, guid: 06ab78e7afb807f49a6ef5671dde8bae, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 487e8e63563d9cb4ca3823991749439b, type: 3}
     playerLifeTags: 
   - text: VESTIDO
     image: {fileID: -3548783339771130264, guid: 03cd8d34a2876a24aa768921a41fc3c3, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b8a8c2b7dced1f84997bcd9634389daf, type: 3}
     playerLifeTags: 

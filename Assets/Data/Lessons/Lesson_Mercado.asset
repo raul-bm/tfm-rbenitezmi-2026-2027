@@ -16,31 +16,41 @@ MonoBehaviour:
   words:
   - text: PAN
     image: {fileID: 8041774921739049974, guid: ac4643185aac4c94cb5196c8eaf7ad3d, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: d3a9aeac3111fa247a18f37350b0fe3d, type: 3}
+    playerLifeTags: 
   - text: UVAS
     image: {fileID: 565356901558748847, guid: 70bed6a665aa0404aaed1e2936ad5f5b, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 6f8a1b2e47a8b1c4d9b6ec28d72b4aaa, type: 3}
+    playerLifeTags: 
   - text: PERAS
     image: {fileID: -8422769136568768137, guid: 42f1db31b0759dc4ca6e9cb59d029293, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b324ad3b8a1b05e4d83888c5d1137dfc, type: 3}
+    playerLifeTags: 
   - text: LECHE
     image: {fileID: 5625350909874969641, guid: 160d09c01114e8d449279628c4c3f03a, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 6b4b7261dacebc64080e07a8d31a66be, type: 3}
+    playerLifeTags: 
   - text: QUESO
     image: {fileID: 8515948755032081205, guid: 8cff008f1ec510f4492f0bedc5121f2a, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 381f2b5d15d86b6468a984ec850cec3a, type: 3}
+    playerLifeTags: 
   - text: HUEVOS
     image: {fileID: 500860767638313828, guid: 4b926bc7657add143943f6259c197ea4, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 236de9f2df775f54f86a4fd60bef7d52, type: 3}
+    playerLifeTags: 
   - text: TOMATE
     image: {fileID: -170058514730257529, guid: 7dc42661613d74047980deb2cf2a1024, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 48965165b5715b84784166bde8560216, type: 3}
+    playerLifeTags: 
   - text: PATATAS
     image: {fileID: -4247398880937020137, guid: 02a5a73f3bad75341a4c7f32c11ddb5d, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: c34976b24c1ff364680e2098deb6caf6, type: 3}
+    playerLifeTags: 
   - text: NARANJA
     image: {fileID: -4150471675066324412, guid: b683155d55ec66045a4907299a4c133e, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 1ff29d9069d896248ab6434b07249b11, type: 3}
+    playerLifeTags: 
   - text: PESCADO
     image: {fileID: 4050190351422356727, guid: 55a41c708c90ba546acd99a9e41297d9, type: 3}
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 1d72af4670bc6fa469415c7c0538c758, type: 3}
+    playerLifeTags: 

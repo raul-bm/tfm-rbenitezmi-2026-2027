@@ -17,30 +17,40 @@ MonoBehaviour:
   - text: SAL
     image: {fileID: -4677227124032544022, guid: d7f3ed933eb203b43871b51c035500a1, type: 3}
     audio: {fileID: 8300000, guid: 203f2b59f087de34186c2a91f3891e52, type: 3}
+    playerLifeTags: 
   - text: OLLA
     image: {fileID: -4181777993198413275, guid: 5b911c519a203b843b60c5f214a100ac, type: 3}
     audio: {fileID: 8300000, guid: 4d0611c877f5b27498fbffba0bfbc433, type: 3}
+    playerLifeTags: 
   - text: VASO
     image: {fileID: 4400565410388769238, guid: e348b9f8ce2d12a4e906b1deeac42a20, type: 3}
     audio: {fileID: 8300000, guid: 921cc5c35edeba040bed0c612fa7a137, type: 3}
+    playerLifeTags: 
   - text: TAZA
     image: {fileID: -4284231805922096032, guid: e820898536dffba419e02f16dc94b29d, type: 3}
     audio: {fileID: 8300000, guid: f36e2cd31d9165948916a243db513381, type: 3}
+    playerLifeTags: 
   - text: PLATOS
     image: {fileID: 8069449667976684921, guid: c4ff5d509d52ff04c85bfac00d6428e6, type: 3}
-    audio: {fileID: 8300000, guid: 913fb6941adcfae40ae5f6e0135c7426, type: 3}
+    audio: {fileID: 8300000, guid: e5cd2ea31ff42bb4c973ef03fae76448, type: 3}
+    playerLifeTags: 
   - text: HORNO
     image: {fileID: 955862430834612186, guid: 0f8dd3f57e2731947b9b8a7eecea582b, type: 3}
     audio: {fileID: 8300000, guid: 2bde0eab127570b44b56e32c2c72d5d3, type: 3}
+    playerLifeTags: 
   - text: NEVERA
     image: {fileID: 3480749079055136602, guid: 120985ad071c98d49967944281db1b72, type: 3}
     audio: {fileID: 8300000, guid: 738831c15d85a2941ae129b6dc68e91a, type: 3}
+    playerLifeTags: 
   - text: BOTELLA
     image: {fileID: 1910558104256577360, guid: f28763b9896144e4ebc90dd574fa9fa9, type: 3}
     audio: {fileID: 8300000, guid: 2816c47682bb35849ab35303de41d305, type: 3}
+    playerLifeTags: 
   - text: CUCHARA
     image: {fileID: 7489650521329465645, guid: 813bcbc852e59c24a93b30fdecf64f42, type: 3}
     audio: {fileID: 8300000, guid: b6b7bb4a56a987d4ead642783a9fff32, type: 3}
+    playerLifeTags: 
   - text: TENEDOR
     image: {fileID: 246967320549898338, guid: 3d16d7cc7924d5344980ed76593ace64, type: 3}
     audio: {fileID: 8300000, guid: d50ce09e6aaa2b2439417cae4f392622, type: 3}
+    playerLifeTags: 
